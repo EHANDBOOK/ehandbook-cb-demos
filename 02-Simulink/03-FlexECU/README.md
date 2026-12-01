@@ -90,7 +90,7 @@ Use these values when filling the workflow inputs:
 1. `demo_folder`: `02-Simulink/03-FlexECU/Input`
 2. `storage_type`: `GIT`
 3. `storage_url`: `https://github.com/EHANDBOOK/ehandbook-cb-demos.git`
-4. `config_File` (optional):
+4. `config_file` (optional):
    - No mask images (faster): `02-Simulink/03-FlexECU/config.txt`
    - With MATLAB connection (for mask images): `02-Simulink/03-FlexECU/config-with-matlab-connection.txt`
 
@@ -102,7 +102,7 @@ Use these values when filling the workflow inputs:
 
 The container generation is initiated by creating a GitHub Issue using the **EHANDBOOK Container Request** issue form.
 
-Direct request link: [EHANDBOOK Container Request](https://github.com/EHANDBOOK/ehandbook-cb-demos/issues/new?template=ehb-container-request.yml&demo_folder=02-Simulink%2F03-FlexECU%2FInput&config_file=02-Simulink%2F03-FlexECU%2Fconfig.txt)
+Direct request link: [EHANDBOOK Container Request](https://github.com/EHANDBOOK/ehandbook-cb-demos/issues/new?template=ehb-container-request.yml&demo_folder=02-Simulink%2F03-FlexECU%2FInput&config_file=02-Simulink%2F03-FlexECU%2Fconfig-with-matlab-connection.txt)
 
 > The issue form must be available from the repository's default branch and stored under `.github/ISSUE_TEMPLATE/`.
 
