@@ -25,6 +25,8 @@ docuUnits:
     displayName: "Opm (Operation Mode)"
   - id: Sensors
     displayName: "Sensors (Sensor Value Treatment)"
+  - id: Stc
+    displayName: "Stc (Starter Calculation)"
   - id: T2t
     displayName: "T2t (Torque to throttle calculation)"
   - id: Tqs
@@ -45,6 +47,7 @@ tocs:
     - idRef: Lcc
     - idRef: Opm
     - idRef: Sensors
+    - idRef: Stc
     - idRef: T2t
     - idRef: Tqs
   - displayName: ECU interface functions
